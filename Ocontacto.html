@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio - Anissa Raidy</title>
+    <link rel="stylesheet" href="Oestilos.css">
+
+    <style>
+        /* Agregamos una pequeña regla exclusiva para el formulario sin romper el CSS global */
+        .form-grupo {
+            margin-bottom: 15px;
+        }
+        .form-grupo label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+            color: var(--azul-oscuro);
+            font-size: 14px;
+        }
+        .form-control {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+        .btn-enviar {
+            background-color: var(--azul-medio);
+            color: #fff;
+            border: none;
+            padding: 12px 20px;
+            font-weight: bold;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+            font-size: 15px;
+            transition: background 0.2s;
+        }
+        .btn-enviar:hover {
+            background-color: var(--azul-oscuro);
+        }
+    </style>
+</head> 
+
+<body>
+    <div class="header-top">
+            <div class="logo-section">
+                <img src="https://static.wixstatic.com/media/d96502_c7db4c5616ad41848b6685843105df6d~mv2.png/v1/fill/w_226,h_234,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/d96502_c7db4c5616ad41848b6685843105df6d~mv2.png" alt="logo epo5" class="logo-institucional" style="display: block; margin: 0 auto; width: 100px; float: left;">
+                    <div class="titulo-escuela">
+                    <div style="text-align: right;">
+                    <h1>Escuela Preparatoria Oficial Núm. 05</h1>
+                    <p>Almoloya de Juárez</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    <div class="main-container">
+        <div class="star-decor" style="top: 15px; left: 20px;">★</div>
+        <div class="star-decor" style="bottom: 30px; right: 25px; animation-delay: 1s;">★</div>
+        <div class="star-decor" style="top: 40%; right: 40px; animation-delay: 1.5s;">★</div>
+
+        <div class="header-scrap">
+            <h1>Estructura de la Lengua</h1>
+        </div>
+
+        <div class="nav-section">
+            <div class="nav-title">Índice</div>
+            <div class="grid-menu">
+                <a href="desktop.html" class="menu-item">
+                    <span class="menu-number">01</span> Inicio
+                </a>
+                <a href="OProyecto-PAEC.html" class="menu-item">
+                    <span class="menu-number">02</span> Proyecto PAEC
+                </a>
+                <a href="OPensamiento logico matematico.html" class="menu-item">
+                    <span class="menu-number">03</span> Pensamiento Logico Matematico
+                </a>
+                <a href="Ocomprension.html" class="menu-item">
+                    <span class="menu-number">04</span> Comprensión lectora
+                </a>
+                <a href="Oestructura.html" class="menu-item">
+                    <span class="menu-number">05</span> Estructura de la lengua
+                </a>
+                <a href="Ocontacto.html" class="menu-item">
+                    <span class="menu-number">06</span> Contacto
+                </a>
+            </div>
+        </div>
+
+        <main>
+        <div class="content-card">
+            <div style= "center; text-align: center;">
+            <h2>Contacto y Sugerencias</h2>
+            <p>¿Tienes alguna duda o te gustaría que agreguemos un tema al repositorio? ¡Escríbenos en nuestro buzón comunitario!</p>
+        </div>
+            
+            <form action="#" method="POST">
+                <div class="form-grupo">
+                    <label for="nombre">Nombre Completo:</label>
+                    <input type="text" id="nombre" name="nombre" class="form-control" placeholder="Ej. Santiago Martinez Renedo" required>
+                </div>
+
+                <div class="form-grupo">
+                    <label for="correo">Correo Electrónico:</label>
+                    <input type="email" id="correo" name="correo" class="form-control" placeholder="ejemplo@correo.com" required>
+                </div>
+
+                <div class="form-grupo">
+                    <label for="rol">¿Quién nos visita?</label>
+                    <select id="rol" name="rol" class="form-control" required>
+                        <option value="">Selecciona una opción...</option>
+                        <option value="estudiante">Estudiante de Secundaria / Aspirante</option>
+                        <option value="alumno-epo">Estudiante de la EPO 05</option>
+                        <option value="docente">Docente / Directivo</option>
+                        <option value="padre">Padre de Familia / Vecino de la Comunidad</option>
+                    </select>
+                </div>
+
+                <div class="form-grupo">
+                    <label for="mensaje">Tu Mensaje o Sugerencia:</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" class="form-control" placeholder="Escribe aquí tus dudas o comentarios sobre los temas académicos..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-enviar"> Enviar Mensaje Comunitario</button>
+            </form>
+
+        </div>
+    </main>
+</div>
+</main>
+<br>
+
+            <footer>
+        <p>Equipo desarrollador: <strong>"PIXEL CORE"</strong></p>
+        <p>Sexto semestre - Generación 2023-2026</p>
+        <p>Fecha de elaboración: Mayo 2026</p>
+        <p>Síguenos en: <a class="social-link" href="https://www.facebook.com/EPO5.almoloya" target="_blank">Facebook</a></p>
+        <p>© Escuela Preparatoria Oficial Núm. 05</p>
+        </footer> 

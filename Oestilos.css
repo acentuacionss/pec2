@@ -1,0 +1,270 @@
+ * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            background-color: #FCFCFA;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #725c3a;
+            min-height: 100vh;
+            padding: 20px;
+            font-size: 18px;
+        }
+
+        /* Contenedor Principal (Estilo Tapete / Póster) */
+        .main-container {
+            background-color: #C8DBA9;
+            background-image: 
+                linear-gradient(rgba(251, 249, 231, 0.8) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(251, 249, 231, 0.8) 1px, transparent 1px);
+            background-size: 25px 25px;
+            border: 8px solid #809671; /* Borde */
+            border-radius: 16px;
+            width: 100%;
+            max-width: 1900px;
+            min-height: 600px;
+            position: relative;
+            box-shadow: 0 25px 50px rgba(0,0,0,0.5);
+            padding: 40px;
+            overflow: hidden;
+        }
+
+        /* Estrellas decorativas del fondo animadas */
+        .star-decor {
+            position: absolute;
+            color: #FCFCFA;
+            font-size: 28px;
+            opacity: 0.8;
+            user-select: none;
+            animation: pulse 3s infinite ease-in-out;
+        }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 0.6; }
+            50% { transform: scale(1.2); opacity: 0.9; }
+        }
+
+        /* Encabezado / Título principal estilo Recorte Premium */
+        .header-scrap {
+            background: #FCFCFA;
+            color: #9E805C;
+            padding: 25px 40px;
+            border-radius: 12px;
+            box-shadow: 5px 8px 0px rgba(0,0,0,0.2);
+            transform: rotate(-1.5deg);
+            margin: 0 auto 40px auto;
+            text-align: center;
+            max-width: 650px;
+            position: relative;
+        }
+        .header-scrap h1 {
+            font-size: 42px;
+            font-family: 'Arial Black', Impact, sans-serif;
+            text-transform: uppercase;
+            letter-spacing: -1px;
+            line-height: 1;
+        }
+        .header-scrap p {
+            font-size: 14px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-top: 5px;
+            opacity: 0.8;
+        }
+
+        /* Bloque de Índice / Menú de Navegación (Daftar Isi) */
+        .nav-section {
+            background: rgba(255, 255, 255, 0.05);
+            border: 2px solid rgba(251, 249, 231, 0.8);
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 40px;
+            backdrop-filter: blur(5px);
+        }
+        .nav-title {
+            text-align: center;
+            font-size: 18px;
+            font-weight: bold;
+            color: #9E805C;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+        }
+        .grid-menu {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+        .menu-item {
+            background: #FCFCFA;
+            color: #9E805C;
+            padding: 12px 15px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+        }
+        .menu-item:hover {
+            transform: translateY(-3px) scale(1.02);
+            background: #FCFCFA;
+            box-shadow: 0 6px 12px rgba(255,215,0,0.3);
+        }
+        .menu-number {
+            font-size: 20px;
+            font-family: 'Arial Black', sans-serif;
+            margin-right: 12px;
+            opacity: 0.7;
+            border-right: 2px solid rgba(13, 35, 71, 0.2);
+            padding-right: 8px;
+        }
+
+        /* Sección de Tarjetas de Contenido Informativo */
+        .content-card {
+            background: #FCFCFA;
+            color: #9E805C;
+            border-radius: 12px;
+            padding: 25px;
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            box-shadow: 9px 8px 0px rgba(0,0,0,0.15);
+            position: relative;
+            margin: 1 auto;
+            align-self: start;
+            text-align: justify
+        }
+        .card-header {
+            border-bottom: 2px solid #FCFCFA
+            padding-bottom: 10px;
+            font-size: 22px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        .card-body {
+            font-size: 15px;
+            line-height: 1.6;
+            font-weight: 500;
+        }
+
+        /* Botón de Entrada Principal (Inicia) */
+        .action-container {
+            display: flex;
+            justify-content: center;
+            margin-top: 40px;
+        }
+        .btn-inicia {
+            background: #FCFCFA;
+            color: #9E805C;
+            padding: 15px 45px;
+            font-size: 18px;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 30px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            box-shadow: 0 5px 15px rgba(255, 215, 0, 0.3);
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+        .btn-inicia:hover {
+            background: #FCFCFA;
+            color: #9E805C;
+            border-color: #E8E8E6;
+            transform: scale(1.05);
+            box-shadow: 0 8px 25px rgba(255, 215, 0, 0.5);
+        }
+
+        .paec-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .Seccion-Mision {
+         display: grid;
+        /* Creamos exactamente 3 columnas del mismo tamaño de lado a lado */
+        grid-template-columns: repeat(3, 1fr); 
+        gap: 20px; /* Espacio uniforme entre las 3 tarjetas */
+        margin-top: 50px;
+        width: 100%;
+        }  
+
+        .paec-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .paec-seccion {
+            background:#FCFCFA;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.06);
+            border: 1px solid rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .paec-seccion:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 25px rgba(0,0,0,0.1);
+        }
+
+        .paec-seccion h3 {
+            color: var(--azul-oscuro);
+            font-size: 20px;
+            margin-bottom: 15px;
+            border-bottom: 2px solid var(--azul-claro);
+            padding-bottom: 8px;
+        }
+
+        .paec-seccion p, .paec-seccion ul {
+            font-size: 15px;
+            color: #444;
+            text-align: justify;
+        }
+
+        .paec-seccion ul {
+            list-style-position: inside;
+            padding-left: 10px;
+        }
+
+        .paec-seccion li {
+            margin-bottom: 8px;
+        }
+
+        @media (max-width: 600px) {
+            .paec-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        footer {
+        text-align: center;
+        }
+
+        .content-cardMat {
+            background: #FCFCFA;
+            color: #9E805C;
+            border-radius: 12px;
+            padding: 25px;
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            box-shadow: 4px 6px 0px rgba(0,0,0,0.15);
+            position: relative;
+            margin: 1 auto;
+            align-self: start;
+        }
+        .card-headerMat {
+            border-bottom: 2px solid #9E805C
+            padding-bottom: 10px;
+            font-size: 22px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }

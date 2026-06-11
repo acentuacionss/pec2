@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Repositorio Digital Educativo - Inicio</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            background-color: #FCFCFA; 
+            font-family: 'Courier New', Courier, monospace;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow: hidden;
+        }
+        /* Tapete de corte verde (Mat) */
+        .cutting-mat {
+            background-color: #C8DBA9;
+            background-image: 
+                linear-gradient(rgba(251, 249, 231, 0.8)1px, transparent 1px),
+                linear-gradient(90deg, rgba(251, 249, 231, 0.8) 1px, transparent 1px);
+            background-size: 20px 20px;
+            border: 12px solid #1e4229;
+            border-radius: 8px;
+            width: 90vw;
+            max-width: 950px;
+            height: 85vh;
+            max-height: 550px;
+            position: relative;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        /* Letrero Principal estilo papel recortado */
+        .title-container {
+            background: #FCFCFA;
+            padding: 30px 50px;
+            box-shadow: 3px 5px 0px rgba(0,0,0,0.2);
+            transform: rotate(-2deg);
+            border: 1px solid #dcd5c9;
+            position: relative;
+            text-align: center;
+            max-width: 80%;
+        }
+        .title-container::before {
+            content: '';
+            position: absolute;
+            top: -10px;
+            left: 10%;
+            width: 80px;
+            height: 25px;
+            background: rgba(255, 255, 255, 0.4);
+            transform: rotate(-5deg);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+        .sub-tag {
+            background: #B3B792;
+            color: white;
+            padding: 3px 10px;
+            font-size: 14px;
+            font-weight: bold;
+            display: inline-block;
+            transform: rotate(-1deg);
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        h1 {
+            color: #B3B792;
+            font-size: 55px;
+            font-family: 'Arial Black', Impact, sans-serif;
+            line-height: 0.9;
+            letter-spacing: -2px;
+            text-transform: uppercase;
+        }
+        .author-tag {
+            background: #B3B792;
+            color: white;
+            padding: 5px 15px;
+            font-size: 16px;
+            margin-top: 15px;
+            display: inline-block;
+            transform: rotate(1deg);
+        }
+        /* Nota adhesiva con el botón */
+        .sticky-note {
+            background: #fbfab6;
+            padding: 20px;
+            width: 140px;
+            height: 140px;
+            position: absolute;
+            right: 10%;
+            bottom: 15%;
+            transform: rotate(6deg);
+            box-shadow: 5px 5px 10px rgba(0,0,0,0.15);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .sticky-note::before {
+            content: '';
+            position: absolute;
+            top: -12px;
+            left: 30%;
+            width: 50px;
+            height: 20px;
+            background: rgba(210, 105, 180, 0.4); /* Cinta adhesiva morada */
+            transform: rotate(-2deg);
+        }
+        .years {
+            font-size: 18px;
+            font-weight: bold;
+            color: #333;
+            text-align: center;
+            line-height: 1.2;
+        }
+        .btn-entra {
+            background: #809671;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: none;
+            font-size: 14px;
+            border-radius: 4px;
+            transition: transform 0.2s;
+            box-shadow: 0 3px 0 #B3B792;
+        }
+        .btn-entra:hover {
+            transform: scale(1.05);
+            background: #809671;
+        }
+        /* Elementos decorativos simulando la mesa de trabajo */
+        .decor {
+            position: absolute;
+            opacity: 0.8;
+            pointer-events: none;
+        }
+        .pencil {
+            width: 12px;
+            height: 180px;
+            background: linear-gradient(90deg, #f0a500, #ffc045, #f0a500);
+            left: 8%;
+            top: 10%;
+            transform: rotate(-25deg);
+            border-radius: 2px;
+            box-shadow: 5px 5px 5px rgba(0,0,0,0.2);
+        }
+        .ruler {
+            width: 40px;
+            height: 300px;
+            background: rgba(220, 220, 220, 0.7);
+            border-left: 2px solid #999;
+            right: 5%;
+            top: 20%;
+            transform: rotate(15deg);
+            box-shadow: 5px 5px 5px rgba(0,0,0,0.15);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="cutting-mat">
+        <!-- Elementos de utilería visuales -->
+        <div class="decor pencil"></div>
+        <div class="decor ruler"></div>
+
+        <!-- Bloque central de título -->
+        <div class="title-container">
+            <span class="sub-tag">Proyecto PAEC</span>
+            <h1>Repositorio<br>Digital<br>Educativo</h1>
+            <span class="author-tag">PIXEL CORE by RG</span>
+        </div>
+
+        <!-- Post-it interactivo -->
+        <div class="sticky-note">
+            <div class="years">2023<br>2026</div>
+            <a href="desktop.html" class="btn-entra">INICIA</a>
+        </div>
+    </div>
+
+</body>
+</html>
